@@ -1,0 +1,19 @@
+{
+  "classes": [
+    {
+      "id": 0,
+      "name": "Healthy",
+      "solution": "Tanaman sehat. Tidak perlu tindakan khusus."
+    },
+    {
+      "id": 1,
+      "name": "Leaf Blight",
+      "solution": "Buang daun yang terinfeksi. Gunakan fungisida sesuai label."
+    },
+    {
+      "id": 2,
+      "name": "Powdery Mildew",
+      "solution": "Semprot dengan larutan baking soda atau fungisida khusus."
+    }
+  ]
+}

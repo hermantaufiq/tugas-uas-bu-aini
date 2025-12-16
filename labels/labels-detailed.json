@@ -1,0 +1,149 @@
+{
+  "classes": [
+    {
+      "id": 0,
+      "name": "Sehat",
+      "displayName": "Tanaman Sehat",
+      "description": "Tanaman dalam kondisi prima tanpa tanda-tanda penyakit atau gangguan hama. Daun berwarna hijau cerah dengan tekstur normal dan tidak ada bintik atau perubahan warna.",
+      "symptoms": [
+        "Daun berwarna hijau cerah dan seragam",
+        "Tidak ada bintik atau perubahan warna",
+        "Pertumbuhan normal dan teratur",
+        "Tidak ada keriput atau kerutan pada daun"
+      ],
+      "treatment": [
+        "Tidak memerlukan perlakuan khusus",
+        "Lanjutkan perawatan rutin seperti penyiraman",
+        "Berikan pemupukan sesuai jadwal",
+        "Lakukan kontrol hama preventif"
+      ],
+      "prevention": [
+        "Jaga kebersihan lingkungan sekitar tanaman",
+        "Lakukan rotasi tanaman secara berkala",
+        "Terapkan penyiraman yang tepat pada pagi atau sore hari",
+        "Berikan pupuk sesuai kebutuhan tanaman"
+      ]
+    },
+    {
+      "id": 1,
+      "name": "Leaf Rust",
+      "displayName": "Karat Daun (Leaf Rust)",
+      "description": "Penyakit yang disebabkan oleh jamur menyebabkan munculnya bintik-bintik coklat kemerahan atau oranye pada permukaan daun. Penyakit ini umumnya terjadi pada kondisi lembab dan dapat menyebar dengan cepat.",
+      "symptoms": [
+        "Bintik-bintik coklat kemerahan atau oranye pada permukaan daun",
+        "Terdapat bubuk berwarna kuning atau coklat di bawah daun",
+        "Daun menguning dan akhirnya gugur",
+        "Biasanya menyerang daun bagian bawah lebih dulu"
+      ],
+      "treatment": [
+        "Potong dan buang daun yang terinfeksi",
+        "Semprot dengan fungisida tembaga atau sulfur",
+        "Aplikasi setiap 7-10 hari hingga penyakit terkontrol",
+        "Hindari menyiram daun secara langsung, siram dari akar"
+      ],
+      "prevention": [
+        "Tingkatkan sirkulasi udara di sekitar tanaman",
+        "Jangan membiarkan daun terlalu lembab",
+        "Isolasi tanaman yang terinfeksi dari tanaman lainnya",
+        "Gunakan benih atau bibit yang tahan penyakit"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Early Blight",
+      "displayName": "Hawar Awal (Early Blight)",
+      "description": "Penyakit jamur yang menyebabkan bintik-bintik coklat berbentuk cincin konsentrik (seperti target) pada daun. Penyakit ini lebih umum pada tanaman tomat dan kentang, terutama saat cuaca hangat dan lembab.",
+      "symptoms": [
+        "Bintik coklat dengan pola cincin konsentrik (seperti target)",
+        "Diameter bintik 5-13 mm",
+        "Daun secara bertahap menguning dan mati",
+        "Penyakit berkembang dari daun bawah ke atas"
+      ],
+      "treatment": [
+        "Buang daun yang terinfeksi segera",
+        "Potong 15-20 cm di bawah gejala",
+        "Semprot dengan fungisida berbahan belerang atau tembaga",
+        "Aplikasi setiap 7-10 hari atau sesuai label"
+      ],
+      "prevention": [
+        "Berikan jarak tanam yang cukup untuk sirkulasi udara",
+        "Jangan menyiram dari atas, siram di bagian pangkal",
+        "Buang sisa-sisa tanaman yang terinfeksi",
+        "Gunakan varietas yang tahan penyakit"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Late Blight",
+      "displayName": "Hawar Akhir (Late Blight)",
+      "description": "Penyakit yang disebabkan oleh oomycete yang sangat merugikan tanaman tomat dan kentang. Menyebabkan bintik-bintik hijau gelap pada daun yang cepat meluas dan mengakibatkan daun mati dengan cepat.",
+      "symptoms": [
+        "Bintik-bintik hijau gelap atau abu-abu pada daun",
+        "Bintik berkembang dengan cepat dalam cuaca lembab",
+        "Tepi bintik berwarna kuning kecoklatan",
+        "Terjadi pertumbuhan putih halus di bawah daun (sporangia)",
+        "Seluruh daun dapat mati dalam beberapa hari"
+      ],
+      "treatment": [
+        "Buang dan bakar daun serta tanaman yang terinfeksi",
+        "Jangan kompos tanaman terinfeksi",
+        "Semprot dengan fungisida kuprooxychloride atau mancozeb",
+        "Aplikasi setiap 5-7 hari saat cuaca lembab"
+      ],
+      "prevention": [
+        "Hindari cuaca lembab dengan jarak tanam yang lebar",
+        "Jangan menyiram daun, siram pada pangkal saja",
+        "Gunakan varietas tahan penyakit",
+        "Lakukan rotasi tanaman minimal 3 tahun"
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Powdery Mildew",
+      "displayName": "Embun Tepung (Powdery Mildew)",
+      "description": "Penyakit jamur yang menyebabkan lapisan putih atau abu-abu yang terlihat seperti tepung pada permukaan daun, batang, dan bunga. Penyakit ini umum terjadi pada kondisi kering dengan kelembaban sedang.",
+      "symptoms": [
+        "Lapisan putih tepung pada daun, batang, dan bunga",
+        "Daun yang terserang menjadi keriput dan cacat",
+        "Penyakit dapat menyebar ke seluruh tanaman",
+        "Dalam kasus parah, daun dapat jatuh dan tanaman lemah"
+      ],
+      "treatment": [
+        "Semprot dengan larutan baking soda (1 sdm per liter air)",
+        "Atau gunakan fungisida belerang atau sulfur",
+        "Aplikasi setiap 7-14 hari hingga penyakit hilang",
+        "Lepaskan dan buang daun yang sangat terserang"
+      ],
+      "prevention": [
+        "Berikan penyejuk alami seperti naungan ringan",
+        "Jaga kelembaban tanah dengan baik",
+        "Tingkatkan aliran udara di sekitar tanaman",
+        "Hindari pemberian nitrogen berlebihan"
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Septoria Leaf Spot",
+      "displayName": "Bercak Daun Septoria",
+      "description": "Penyakit jamur yang ditandai dengan bintik-bintik bulat berwarna coklat gelap dengan halo kuning pada daun. Penyakit ini berkembang pesat dalam kondisi cuaca lembab dan bertiup angin.",
+      "symptoms": [
+        "Bintik bulat kecil berwarna coklat gelap (diameter 2-3 mm)",
+        "Setiap bintik dikelilingi halo kuning",
+        "Pusat bintik dapat memiliki titik hitam kecil (picnidium)",
+        "Daun yang banyak terserang menjadi kuning dan rontok"
+      ],
+      "treatment": [
+        "Buang daun dan cabang yang terinfeksi",
+        "Sterilkan alat potong setelah setiap potongan",
+        "Semprot dengan fungisida berbahan tembaga atau chlorothalonil",
+        "Aplikasi setiap 7-10 hari"
+      ],
+      "prevention": [
+        "Jangan menyiram dari atas, siram di pangkal tanaman",
+        "Jaga tanaman tetap kering di sore hari",
+        "Buang sisa-sisa tanaman di musim gugur",
+        "Jangan menyentuh daun saat tanaman basah"
+      ]
+    }
+  ]
+}
